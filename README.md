@@ -60,5 +60,5 @@ Para abrir y trabajar con el código fuente del proyecto, necesitarás:
 
 *📞 Contacto*
 
-- [@dololozanofernandez](https://github.com/dololozanofernandez-cloud)
+- [@dolo-lozano-fernandez](https://github.com/dolo-lozano-fernandez)
 
